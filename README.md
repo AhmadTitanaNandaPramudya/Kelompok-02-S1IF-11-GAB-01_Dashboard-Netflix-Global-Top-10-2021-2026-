@@ -72,7 +72,7 @@ Lalu buka `http://localhost:8080` di browser.
 
 | Nama | NIM |
 | --- | --- |
-| Wildan Daffa Hakim Putra Antara | 2311102055 |
-| Bintang Yudhistira | 2311102052 |
 | Ahmad Titana Nanda Pramudya | 2311102042 |
 | Alfin Ilham Berlianto | 2311102047 |
+| Bintang Yudhistira| 2311102052 |
+| Wildan Daffa Hakim Putra Antara| 2311102055 |
