@@ -49,5 +49,5 @@ Lalu buka `http://localhost:8080` di browser.
 ## Anggota
 - Wildan Daffa Hakim Putra A (231110205)
 - Bintang Yudhistira (2311102052)
-- Nama Anggota 3 (NIM)
-- Nama Anggota 4 (NIM)
+- Ahmad Titana Nanda Pramudya (2311102042)
+- Alfin Ilham Berlianto (2311102047)
